@@ -1,0 +1,42 @@
+{
+  "name": "@leozhang325/blender-plugin",
+  "version": "3.1.0",
+  "description": "AGH × Blender 直连插件（GUI 优先，无头备用）：6 个模型工具让 AI 直接驱动 Blender——blender_session、blender_op、blender_py、blender_see、blender_run、blender_inspect；Gateway 单一端点、addon 反向连接，36 family / 239 op 的契约层。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "package.json"
+  ],
+  "keywords": [
+    "agh",
+    "blender",
+    "ai-agent",
+    "tooling",
+    "bpy",
+    "cycles",
+    "skill",
+    "modeling"
+  ],
+  "license": "BSD-3-Clause",
+  "agnes": {
+    "plugins": [
+      {
+        "name": "agh-blender-plugin",
+        "title": "AGH × Blender 直连插件",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
